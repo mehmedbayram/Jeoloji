@@ -23,11 +23,11 @@
 "title7": "DRAGOS",
 "link7": "https://kamerayayin.ibb.istanbul/turistikcam/dragos.stream/playlist.m3u8",
 
-"title8": "EMİNÖNÜ (false 2026)",
-"link8": "https://livestream.ibb.gov.tr/cam_turistik/b_eminonu.stream/playlist.m3u8",
+"title8": "EMİNÖNÜ",
+"link8": "https://kamerayayin.ibb.istanbul/turistikcam/eminonu.stream/playlist.m3u8",
 
 "title9": "EMİRGAN",
-"link9": "https://kamerayayin.ibb.istanbul/turistikcam/dragos.stream/playlist.m3u8",
+"link9": "https://kamerayayin.ibb.istanbul/turistikcam/emirgan.stream/playlist.m3u8",
 
 "title10": "EYÜP SULTAN",
 "link10": "https://kamerayayin.ibb.istanbul/turistikcam/eyupsultan.stream/playlist.m3u8",
@@ -41,7 +41,7 @@
 "title13": "İSTİKLAL CADDESİ 2(FALSE_2023_10_24)",
 "link13": "https://livestream.ibb.gov.tr/cam_turistik/cam_trsk_istiklal_cad_2.stream/playlist.m3u8",
 
-"title14": "KADIKÖY",
+"title14": "KADIKÖY (false 15102026",
 "link14": "https://kamerayayin.ibb.istanbul/turistikcam/kadikoy.stream/playlist.m3u8",
 
 "title15": "KAPALI ÇARŞI false 2026",
@@ -89,7 +89,7 @@
 "title29": "ULUS PARKI",
 "link29": "https://kamerayayin.ibb.istanbul/turistikcam/ulusparki.stream/playlist.m3u8",
 
-"title30": "KÜÇÜKÇEKMECE",
+"title30": "KÜÇÜKÇEKMECE (false 15102026)",
 "link30": "https://kamerayayin.ibb.istanbul/turistikcam/kucukcekmece.stream/playlist.m3u8",
 
 "title31": "ÜSKÜDAR",
